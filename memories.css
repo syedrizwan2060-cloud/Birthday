@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #ffffff;
+    color: #222;
+    text-align: center;
+  }
+  
+  .page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: none;
+  }
+  
+  .page.active {
+    display: block;
+  }
+  
+  h1 {
+    font-size: 32px;
+    margin-top: 30px;
+  }
+  
+  p {
+    font-size: 18px;
+    max-width: 500px;
+    margin: 20px auto;
+    line-height: 1.6;
+  }
+  
+  .heart {
+    font-size: 55px;
+    margin-top: 40px;
+  }
+  
+  .photos img {
+    width: 90%;
+    max-width: 280px;
+    border-radius: 12px;
+    margin: 10px;
+  }
+  
+  button {
+    margin-top: 30px;
+    padding: 14px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background: #ffd400;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #ffbf00;
+  }
+  

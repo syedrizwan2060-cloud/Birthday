@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f7f7f7;
+    text-align: center;
+    color: #222;
+  }
+  
+  h1 {
+    margin-top: 30px;
+  }
+  
+  .subtitle {
+    opacity: 0.7;
+  }
+  
+  .game-board {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 10px;
+  }
+  
+  .card {
+    background: #fff;
+  border-radius: 16px;
+  height: 240px;   /* ⬅ bigger card */
+  cursor: pointer;
+  perspective: 1000px;
+  }
+  
+  .card-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+  
+  .card.flipped .card-inner {
+    transform: rotateY(180deg);
+  }
+  
+  .card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .front {
+    background: #ddd;
+    font-size: 30px;
+  }
+  
+  .back {
+    transform: rotateY(180deg);
+    background: #fff;
+  }
+  
+  .back img {
+    width: 100%;
+  height: 65%;
+  object-fit: cover;
+  border-radius: 14px 14px 0 0;
+  }
+  
+  .back p {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  /* Desktop */
+  @media (min-width: 768px) {
+    .game-board {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* WIN SCREEN */
+  .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .win-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 300px;
+  }
+  
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 26px;
+    background: gold;
+    border-radius: 30px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+  }
+  

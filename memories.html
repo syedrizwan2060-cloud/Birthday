@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memories ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="memories.css">
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="m1">
+    <div class="heart">❤️</div>
+    <h1>Our Memories</h1>
+    <p>Some moments are not captured by camera, but by heart.</p>
+    <button onclick="go('m1','m2')">Next ➜</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="m2">
+    <h1>Through the Years</h1>
+    <p>You were always there — guiding, protecting, teaching.</p>
+
+    <div class="photos">
+      <img src="img1.jpg" alt="memory">
+      <img src="img2.jpg" alt="memory">
+    </div>
+
+    <button onclick="go('m2','m3')">Next ➜</button>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page" id="m3">
+    <h1>Forever Grateful 🫂</h1>
+    <p>
+      No matter how much I grow,<br>
+      I’ll always be your younger brother ❤️
+    </p>
+    <button id="game">Finish</button>
+  </div>
+
+  <!-- JS -->
+  <script src="memories.js"></script>
+</body>
+</html>
